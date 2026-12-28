@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://impl.service.soa.cpe.eng.kps.ku.ac.th/" targetNamespace="http://impl.service.soa.cpe.eng.kps.ku.ac.th/" version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="c2f" type="tns:c2f" />
+  <xs:element name="c2fResponse" type="tns:c2fResponse" />
+  <xs:element name="cm2in" type="tns:cm2in" />
+  <xs:element name="cm2inResponse" type="tns:cm2inResponse" />
+  <xs:element name="f2c" type="tns:f2c" />
+  <xs:element name="f2cResponse" type="tns:f2cResponse" />
+  <xs:element name="in2cm" type="tns:in2cm" />
+  <xs:element name="in2cmResponse" type="tns:in2cmResponse" />
+  <xs:complexType name="f2c">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="f2cResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="c2f">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="c2fResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="cm2in">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="cm2inResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="in2cm">
+    <xs:sequence>
+      <xs:element name="arg0" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="in2cmResponse">
+    <xs:sequence>
+      <xs:element name="return" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

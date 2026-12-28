@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<definitions xmlns:wsp="http://www.w3.org/ns/ws-policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:tns="http://impl.service.soa.cpe.eng.kps.ku.ac.th/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp1_2="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" name="UnitConversionImplService" targetNamespace="http://impl.service.soa.cpe.eng.kps.ku.ac.th/" xmlns="http://schemas.xmlsoap.org/wsdl/">
+  <types>
+    <xsd:schema>
+      <xsd:import schemaLocation="http://localhost:8080/UC?xsd=1" namespace="http://impl.service.soa.cpe.eng.kps.ku.ac.th/" />
+    </xsd:schema>
+  </types>
+  <message name="in2cm">
+    <part name="parameters" element="tns:in2cm" />
+  </message>
+  <message name="in2cmResponse">
+    <part name="parameters" element="tns:in2cmResponse" />
+  </message>
+  <message name="f2c">
+    <part name="parameters" element="tns:f2c" />
+  </message>
+  <message name="f2cResponse">
+    <part name="parameters" element="tns:f2cResponse" />
+  </message>
+  <message name="c2f">
+    <part name="parameters" element="tns:c2f" />
+  </message>
+  <message name="c2fResponse">
+    <part name="parameters" element="tns:c2fResponse" />
+  </message>
+  <message name="cm2in">
+    <part name="parameters" element="tns:cm2in" />
+  </message>
+  <message name="cm2inResponse">
+    <part name="parameters" element="tns:cm2inResponse" />
+  </message>
+  <portType name="UnitConversionImpl">
+    <operation name="in2cm">
+      <input wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/in2cmRequest" message="tns:in2cm" />
+      <output wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/in2cmResponse" message="tns:in2cmResponse" />
+    </operation>
+    <operation name="f2c">
+      <input wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/f2cRequest" message="tns:f2c" />
+      <output wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/f2cResponse" message="tns:f2cResponse" />
+    </operation>
+    <operation name="c2f">
+      <input wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/c2fRequest" message="tns:c2f" />
+      <output wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/c2fResponse" message="tns:c2fResponse" />
+    </operation>
+    <operation name="cm2in">
+      <input wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/cm2inRequest" message="tns:cm2in" />
+      <output wsam:Action="http://impl.service.soa.cpe.eng.kps.ku.ac.th/UnitConversionImpl/cm2inResponse" message="tns:cm2inResponse" />
+    </operation>
+  </portType>
+  <binding name="UnitConversionImplPortBinding" type="tns:UnitConversionImpl">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <operation name="in2cm">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="f2c">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="c2f">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+    <operation name="cm2in">
+      <soap:operation soapAction="" />
+      <input>
+        <soap:body use="literal" />
+      </input>
+      <output>
+        <soap:body use="literal" />
+      </output>
+    </operation>
+  </binding>
+  <service name="UnitConversionImplService">
+    <port name="UnitConversionImplPort" binding="tns:UnitConversionImplPortBinding">
+      <soap:address location="http://localhost:8080/UC" />
+    </port>
+  </service>
+</definitions>
